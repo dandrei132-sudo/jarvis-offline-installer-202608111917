@@ -1,0 +1,10 @@
+{
+  "ollamaInstallerUrl": "", 
+  "models": [
+    "", 
+    ""
+  ],
+  "ffmpegUrl": "",
+  "pythonEmbeddableUrl": "",
+  "notes": "Fill in full HTTP URLs for Ollama offline installer, model archives, FFmpeg zip, and Python embeddable zip. The build script will download them into the staging folder."
+}
